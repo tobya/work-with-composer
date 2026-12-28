@@ -28,7 +28,7 @@
       $table = [];
       foreach ($localRepoList as $repo) {
           $table[] = [$repo,  'composer','custom-repo'];
-        //$this->info($repo);
+
       }
 
       $this->comment('composer.json Custom Respositories');

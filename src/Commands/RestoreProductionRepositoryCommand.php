@@ -32,7 +32,14 @@
       $allRepositories = Composer::get('repositories');
       unset($allRepositories[$reponame]);
 
-      Composer::set("repositories", $allRepositories);
+      if (count($allRepositories) === 0) {
+
+        Composer::unset("repositories", $allRepositories);
+      } else {
+
+        Composer::set("repositories", $allRepositories);
+      }
+
 
 
       $this->info('Repository restored: ' . $reponame . ' ' . $productionInfo['last_known_version']);
