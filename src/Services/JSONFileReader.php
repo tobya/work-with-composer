@@ -60,7 +60,7 @@
 
       public function unset(string $keyname, $value, $save = true,) : mixed
       {
-          //Arr::set($this->data, $keyname, $value);
+          
           Arr::pull($this->data, $keyname);
           if ($save) {
               $this->write();
