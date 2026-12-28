@@ -2,6 +2,14 @@
 
 All notable changes to `work-with-composer` will be documented in this file.
 
+## v0.9 - 2026-12-28
+
+### What's Changed
+
+* Deal with Empty Repos by @tobya in https://github.com/tobya/work-with-composer/pull/6
+
+**Full Changelog**: https://github.com/tobya/work-with-composer/compare/0.8.4...v0.9
+
 ## 0.8.4 - 2026-09-29
 
 Fix syntax bug
